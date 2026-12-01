@@ -1,0 +1,6 @@
+quantity	estimate	ci_lo	ci_hi	note
+10% trimmed-mean oncogene AUROC difference, 36 families, nothing removed	-0.0541			one-sided permutation p = 0.01649; an outlier-robust alternative to removing families by hand
+20% trimmed-mean oncogene AUROC difference, 36 families, nothing removed	-0.0556			one-sided permutation p = 0.01312; an outlier-robust alternative to removing families by hand
+residual oncogene AUROC difference, 32 families	-0.0033	-0.0412	0.0347	Welch 95% interval; median difference -0.0252
+under-scoring difference, unadjusted	0.0451	0.0076	0.0826	OLS over 32 families, miss ~ paradigm
+under-scoring difference, adjusted for median rank score	0.0093	-0.0241	0.0426	OLS over 32 families, miss ~ paradigm + median driver rank score; t = 0.54

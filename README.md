@@ -61,7 +61,7 @@ leave-one-out calibration, bootstrap CIs). See `scripts/revision/README.md`.
 | `r2d_marginal_vs_gap_ci.py` | per-axis gene-clustered CIs for each predictor's oncogene and TSG AUROC (Fig 1A error bars, S1 Table) |
 | `c2_within_gene_mechanism.py` | gene-stratified conditional logistic regression: the conservation and RSA contrasts estimated strictly within genes (S2 Table) |
 | `r2a_rescue_am564.py` | rescue accounting at AlphaMissense's published 0.564 boundary, with a gene-clustered bootstrap |
-| `r2e_paradigm_leaveout.py` | supervised-vs-unsupervised contrast by unit of analysis, and its sensitivity to removing the raw constraint families (S3 Table, second block) |
+| `r2e_paradigm_leaveout.py` | supervised-vs-unsupervised contrast by unit of analysis, and four analyses of how far it depends on the raw constraint scores: every subset of those four families, a trimmed mean over the untouched panel, leave-one-family-out on the contrast that survives, and the median driver rank score as mediator (S3 Table, blocks 2-5) |
 
 `r2a_rescue_repseed.py`, `r2a_rescue_am564.py` and `r2e_paradigm_leaveout.py` run from the released tables alone:
 
